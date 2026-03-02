@@ -1,4 +1,5 @@
-# PalindromeCheckerApp
+UC2: Print a Hardcoded Palindrome Result
+
 A palindrome is a word, number, phrase, or sequence that reads the same forward and backward.
 Word: madam
 
